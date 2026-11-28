@@ -1,0 +1,64 @@
+
+# Pastas geradas pelo Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Arquivos temporários
+*.tmp
+*.pidb
+*.booproj
+*.svclog
+
+# Cache
+sysinfo.txt
+
+# IDEs
+.vscode/
+.idea/
+.vs/
+
+# Arquivos pessoais
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.suo
+.DS_Store
+Thumbs.db
+
+# Pastas geradas pelo Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Arquivos temporários
+*.tmp
+*.pidb
+*.booproj
+*.svclog
+
+# Cache
+sysinfo.txt
+
+# IDEs
+.vscode/
+.idea/
+.vs/
+
+# Arquivos pessoais
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.suo
+.DS_Store
+Thumbs.db
